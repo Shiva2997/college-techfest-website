@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 🎉 College TechFest
 
 ### One campus. Many talents. Infinite possibilities.
