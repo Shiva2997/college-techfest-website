@@ -386,7 +386,7 @@ database management, testing, Git collaboration, and deployment.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+
 ### Built with 💻 by the College TechFest Team
 
 **College TechFest --- Where Technology Meets Talent.**
